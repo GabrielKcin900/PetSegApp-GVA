@@ -1,0 +1,55 @@
+{
+  "model_name": "petseg_fp32.tflite",
+  "format": "tflite_fp32",
+  "task": "semantic_segmentation_binary",
+  "classes": {
+    "0": "background",
+    "1": "pet"
+  },
+  "num_classes": 2,
+  "image_size": 256,
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      256,
+      256,
+      3
+    ],
+    "layout": "NHWC",
+    "dtype": "float32",
+    "normalize": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "preprocess_android": [
+      "resize bitmap para 256x256",
+      "float32 [0,1] por canal RGB",
+      "normalized[c] = (pixel[c] - mean[c]) / std[c]",
+      "tensor final: [1, 256, 256, 3]"
+    ]
+  },
+  "output": {
+    "name": "output",
+    "shape": [
+      1,
+      256,
+      256,
+      2
+    ],
+    "layout": "NHWC_logits",
+    "dtype": "float32",
+    "postprocess": "argmax na ultima dim (classe) -> mascara [256,256]"
+  },
+  "checkpoint_epoch": 37,
+  "checkpoint_val_loss": 0.16654605803120395,
+  "android_assets_hint": "copiar para android/app/src/main/assets/"
+}

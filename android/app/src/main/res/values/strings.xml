@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">PetSegApp</string>
+    <string name="app_title">Segmentação de Pets (TFLite FP32)</string>
+    <string name="pick_image">Galeria</string>
+    <string name="take_photo">Foto</string>
+    <string name="infer">Inferir</string>
+    <string name="original_label">Imagem original</string>
+    <string name="overlay_label">Máscara segmentada (overlay)</string>
+    <string name="status_idle">Selecione uma imagem para segmentar.</string>
+    <string name="status_ready">Imagem carregada. Toque em Inferir.</string>
+    <string name="status_running">Executando inferência…</string>
+    <string name="status_done">Inferência concluída em %1$d ms.</string>
+    <string name="permission_denied">Permissão necessária para acessar imagens ou câmera.</string>
+    <string name="model_error">Falha ao carregar o modelo TFLite.</string>
+    <string name="no_image">Nenhuma imagem selecionada.</string>
+    <string name="inference_error">Erro na inferência: %1$s</string>
+</resources>

@@ -1,0 +1,2 @@
+Base principal do app Android: https://github.com/tensorflow/examples/tree/master/lite/examples/image_segmentation/android
+Inspiração UI/TFLite: Aandre99 (classificação) https://github.com/Aandre99/Tflite-Android-Classification/tree/master

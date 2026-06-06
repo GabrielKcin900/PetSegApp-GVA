@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# --- Treinamento: dados e artefatos pesados (reproduzir localmente) ---
+training/data/
+training/checkpoints/
+training/outputs/
+training/__pycache__/
+
+# Export TFLite/ONNX/SavedModel (~100+ MB) — gerar com export_tflite.py
+training/exports/*
+!training/exports/.gitkeep
+!training/exports/model_metadata.json
+
+# Checkpoints e modelos soltos (caso fiquem fora das pastas acima)
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# --- Android: build local e modelo em assets ---
+.idea/
+*.iml
+local.properties
+.gradle/
+**/build/
+captures/
+*.apk
+*.aab
+android/app/src/main/assets/*.tflite
+
+# --- IDE / SO / Cursor ---
+.cursor/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- Referências: clone externo (evita repo dentro de repo) ---
+referencias/**/.git/

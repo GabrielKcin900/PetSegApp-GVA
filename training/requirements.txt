@@ -1,0 +1,16 @@
+# PyTorch + torchvision: instalar separadamente com CUDA 11.8:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+torchmetrics>=1.0.0
+tqdm>=4.66.0
+matplotlib>=3.8.0
+
+# Passo 7 — export TFLite
+onnx>=1.16.0
+onnx2tf>=1.26.0
+tensorflow>=2.16.0
+tf_keras>=2.16.0
+onnx_graphsurgeon>=0.5.0
+sng4onnx>=1.0.0
+psutil>=5.9.0
+ai-edge-litert>=1.0.0
