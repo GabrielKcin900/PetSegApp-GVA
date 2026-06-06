@@ -40,4 +40,8 @@ python training/export_tflite.py --checkpoint training/checkpoints/best_iou.pt -
 ## Entregáveis
 
 - Print do app com segmentação funcionando
-- Link do repositório (classroom)
+
+<img width="738" height="1600" alt="WhatsApp Image 2026-06-06 at 20 36 35" src="https://github.com/user-attachments/assets/38854c60-f7af-4168-9d2d-0873b76d8f73" />
+
+- Link do repositório (classroom): https://github.com/GabrielKcin900/PetSegApp-GVA.git
+
