@@ -28,8 +28,8 @@ python training/preview_dataset.py
 ```
 
 Esperado no terminal:
-- `Train subset: 500`
-- `Val subset: 100`
+- `Train subset: 2944`
+- `Val subset: 736`
 - contagem de pixels por classe em cada amostra
 
 Arquivos gerados em `training/outputs/dataset_preview/`:
